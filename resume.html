@@ -89,11 +89,12 @@
           <div class="job-head"><p class="role">Software Engineer</p><span class="when">Mar 2024 to present</span></div>
           <p class="where">Puppet (Perforce Software), Remote</p>
           <ul>
-            <li>Designing a Postgres-backed work queue so any server in a cluster can claim, stop and finish jobs, with row locks and lease deadlines.</li>
-            <li>Moved scheduled jobs in five services from in-memory timers to a shared, database-backed scheduler, so each job runs exactly once across the cluster.</li>
-            <li>Built SSH and NETCONF host-key verification shared by four codebases, tested end to end against simulated network devices.</li>
-            <li>Closed out penetration-test findings: auth middleware, CSRF protection, access control, password policy and vulnerable dependencies.</li>
-            <li>Designed REST APIs that turn upstream failures into clear errors. Led a dual product release and two major framework upgrades.</li>
+            <li>Designing a Postgres-backed work queue so jobs can be claimed, stopped and finished correctly from any server in a cluster. It uses row locks, generation counters and lease deadlines, so late or duplicate results can't corrupt state.</li>
+            <li>Moved scheduled jobs in five services off in-memory timers and onto a shared, database-backed scheduler, so each job runs exactly once across the cluster.</li>
+            <li>Built SSH and NETCONF host-key verification used by four codebases, with a backward-compatible default and integration tests against simulated network devices.</li>
+            <li>Fixed findings from a security penetration test: auth middleware, CSRF protection, access control, password policy and vulnerable dependencies.</li>
+            <li>Designed REST APIs that turn upstream failures into clear, actionable errors, and that check token expiry across three OAuth providers without blocking the page.</li>
+            <li>Led a dual product release and two major framework upgrades.</li>
           </ul>
         </div>
         <div class="job">
@@ -111,8 +112,7 @@
           <p class="where">The Rollup, Remote</p>
           <ul>
             <li>Sole engineer behind the company's internal platform, built from scratch: analytics, sales and client workflows, media tools and the AI agents the team uses day to day.</li>
-            <li>Built data pipelines that pull video and social metrics from third-party APIs, compare each piece of content with similar content, and record the evidence behind every finding.</li>
-            <li>Built an MCP server and Claude Skills so non-technical staff can ask questions of that data in plain English.</li>
+            <li>Built data pipelines that pull video and social metrics from third-party APIs, plus an MCP server and Claude Skills so non-technical staff can ask questions of that data in plain English.</li>
             <li>Designed a multi-agent setup where agents share context but can only write to outside systems through one guarded path, with rate limits and an audit log.</li>
             <li>Built media automation: clips cut from live shows while they stream, template-driven graphics, and a video editing pipeline that cuts on word boundaries.</li>
           </ul>
