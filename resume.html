@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Owen Beckles, resume</title>
+  <meta name="description" content="Resume of Owen Beckles, backend and AI systems engineer.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap">
+  <style>
+    @page { size: letter; margin: 0; }
+    * { box-sizing: border-box; }
+    html { background: #e9e8e4; }
+    body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #141414; }
+    a { color: inherit; text-decoration: none; }
+    .page { width: 816px; min-height: 1056px; margin: 32px auto; padding: 48px 56px; background: #fff; font-size: 12px; line-height: 1.45; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 10px 40px rgba(0, 0, 0, .12); }
+    header { display: flex; justify-content: space-between; align-items: end; gap: 24px; padding-bottom: 16px; border-bottom: 2px solid #141414; }
+    h1 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 38px; line-height: 1; letter-spacing: -0.02em; }
+    .title { margin: 8px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; color: #1f5faf; }
+    .contact { text-align: right; line-height: 1.55; color: #3a3a3a; }
+    .contact p { margin: 0; }
+    .summary { margin: 0; font-size: 12.5px; line-height: 1.55; color: #262626; }
+    .cols { display: flex; gap: 32px; align-items: start; }
+    aside { flex: 0 0 168px; display: flex; flex-direction: column; gap: 18px; }
+    main { flex: 1 1 auto; min-width: 0; padding-left: 28px; border-left: 1px solid #d6d6d6; }
+    h2 { margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: #1f5faf; }
+    .skill { margin-bottom: 9px; }
+    .skill b, .school b { display: block; font-weight: 600; }
+    .skill span, .school span { display: block; margin-top: 1px; color: #3a3a3a; }
+    .school { margin-bottom: 10px; }
+    .when { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #555; }
+    .job { margin-bottom: 12px; }
+    .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .role { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 600; }
+    .where { margin: 1px 0 6px; color: #3a3a3a; font-weight: 500; }
+    ul { margin: 0; padding-left: 15px; display: flex; flex-direction: column; gap: 3px; color: #262626; }
+    @media print {
+      html { background: #fff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+    @media screen and (max-width: 840px) {
+      .page { width: auto; min-height: 0; margin: 0; padding: 28px 22px; box-shadow: none; }
+      header, .cols { flex-direction: column; align-items: start; }
+      .contact { text-align: left; }
+      aside { flex-basis: auto; }
+      main { padding-left: 0; border-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <h1>Owen Beckles</h1>
+        <p class="title">Backend and AI Systems Engineer</p>
+      </div>
+      <div class="contact">
+        <p>Atlanta, GA</p>
+        <p><a href="mailto:owen.beckles@outlook.com">owen.beckles@outlook.com</a></p>
+        <p><a href="https://www.linkedin.com/in/becklesowen/">linkedin.com/in/becklesowen</a>  |  <a href="https://github.com/owenbeckles">github.com/owenbeckles</a></p>
+      </div>
+    </header>
+
+    <p class="summary">Backend engineer with over five years of experience, focused on distributed systems, concurrency and security. I work across Clojure, Java, Go, Ruby and TypeScript, and for the past year I've also been building AI agent systems from scratch.</p>
+
+    <div class="cols">
+      <aside>
+        <section>
+          <h2>Skills</h2>
+          <div class="skill"><b>Languages</b><span>TypeScript, Clojure, Java, Ruby, Go, Python, SQL</span></div>
+          <div class="skill"><b>Backend</b><span>PostgreSQL, distributed job scheduling, REST, GraphQL, OpenAPI, Node.js</span></div>
+          <div class="skill"><b>AI</b><span>Claude API, MCP servers, Claude Skills, multi-agent systems, Claude Code</span></div>
+          <div class="skill"><b>Security</b><span>Auth and access control, CSRF, OAuth, SAML, LDAP, SSH</span></div>
+          <div class="skill"><b>Infra and testing</b><span>Vercel, Docker, Jenkins, GitHub Actions, Vitest, RSpec, JUnit, Playwright</span></div>
+          <div class="skill"><b>Also</b><span>ffmpeg, Whisper, React, Next.js</span></div>
+        </section>
+        <section>
+          <h2>Education</h2>
+          <div class="school"><b>Georgia State University</b><span>B.S. Computer Science</span><span class="when">2017 to 2020</span></div>
+          <div class="school"><b>App Academy</b><span>Full-Stack Web Development</span><span class="when">2020 to 2021</span></div>
+        </section>
+      </aside>
+
+      <main>
+        <h2>Experience</h2>
+        <div class="job">
+          <div class="job-head"><p class="role">Software Engineer</p><span class="when">Mar 2024 to present</span></div>
+          <p class="where">Puppet (Perforce Software), Remote</p>
+          <ul>
+            <li>Designing a Postgres-backed work queue so any server in a cluster can claim, stop and finish jobs, with row locks and lease deadlines.</li>
+            <li>Moved scheduled jobs in five services from in-memory timers to a shared, database-backed scheduler, so each job runs exactly once across the cluster.</li>
+            <li>Built SSH and NETCONF host-key verification shared by four codebases, tested end to end against simulated network devices.</li>
+            <li>Closed out penetration-test findings: auth middleware, CSRF protection, access control, password policy and vulnerable dependencies.</li>
+            <li>Designed REST APIs that turn upstream failures into clear errors. Led a dual product release and two major framework upgrades.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><p class="role">Associate Software Engineer</p><span class="when">Sep 2021 to Mar 2024</span></div>
+          <p class="where">Puppet, Remote</p>
+          <ul>
+            <li>Migrated a legacy Ruby web app to Next.js and owned its authentication flow.</li>
+            <li>Took over a public Ruby gem through a major release, built a GDPR data-deletion workflow, and added end-to-end and load testing.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><p class="role">AI Systems Engineer (Contract)</p><span class="when">May 2025 to present</span></div>
+          <p class="where">The Rollup, Remote</p>
+          <ul>
+            <li>Sole engineer behind the company's internal platform, built from scratch: analytics, sales and client workflows, media tools and the AI agents the team uses day to day.</li>
+            <li>Built data pipelines that pull video and social metrics from third-party APIs, compare each piece of content with similar content, and record the evidence behind every finding.</li>
+            <li>Built an MCP server and Claude Skills so non-technical staff can ask questions of that data in plain English.</li>
+            <li>Designed a multi-agent setup where agents share context but can only write to outside systems through one guarded path, with rate limits and an audit log.</li>
+            <li>Built media automation: clips cut from live shows while they stream, template-driven graphics, and a video editing pipeline that cuts on word boundaries.</li>
+          </ul>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

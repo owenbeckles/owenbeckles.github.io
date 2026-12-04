@@ -1,591 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Owen Beckles, backend and AI systems engineer</title>
+  <meta name="description" content="Owen Beckles is a backend and AI systems engineer in Atlanta, working on distributed systems, security and AI agents.">
+  <meta name="theme-color" content="#0B0D12">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Owen Beckles, backend and AI systems engineer">
+  <meta property="og:description" content="Distributed systems, security and AI agents. Based in Atlanta.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-<!DOCTYPE html>
-    <html lang="en">
+  <header class="wrap site-header">
+    <a class="brand" href="#top" aria-label="Owen Beckles, home">
+      <span class="brand-mark" aria-hidden="true">ob</span>
+      <span class="brand-name">owen beckles</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#path">Path</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="pill" href="resume.pdf">Resume</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu" data-menu-open>
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h10"/></svg>
+    </button>
+  </header>
 
-    <head>
-        <meta charset="utf-8" />
-        <title>Owen Beckles</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Premium Bootstrap 4 Landing Page Template" />
-        <meta name="keywords" content="bootstrap 4, premium, marketing, multipurpose" />
-        <meta content="Uniquecrew" name="author" />
-        <!-- favicon -->
-        <link rel="shortcut icon" href="images/favicon.ico">
-        <!-- Bootstrap -->
-        <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" />
-        <!-- Magnific -->
-        <link href="css/magnific-popup.css" rel="stylesheet" type="text/css" />
-        <!-- Icon -->
-        <link href="css/materialdesignicons.min.css" rel="stylesheet" type="text/css" />
-    
-        <!-- SLICK SLIDER -->
-        <link rel="stylesheet" href="css/owl.carousel.min.css"/> 
-        <link rel="stylesheet" href="css/owl.theme.css"/> 
-        <link rel="stylesheet" href="css/owl.transitions.css"/>  
-        <script src="https://kit.fontawesome.com/5f687e75e1.js" crossorigin="anonymous"></script> 
-        <!-- Custom Css -->
-        <link href="css/style.css" rel="stylesheet" type="text/css" id="theme-opt" />
-        <link href="css/colors/default.css" rel="stylesheet" id="color-opt">
-    
-        <script>
-            document.addEventListener("DOMContentLoaded", function() {
-                var player = document.getElementById("video");
-                player.click();
-            });
-        </script>
-    </head>
-    
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <div class="menu-top">
+      <span class="mono dim">menu</span>
+      <button class="menu-btn" type="button" aria-label="Close menu" data-menu-close>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="menu-links" aria-label="Main">
+      <a href="#path">Path <span>01</span></a>
+      <a href="#work">Work <span>02</span></a>
+      <a href="#experience">Experience <span>04</span></a>
+      <a href="#about">About <span>05</span></a>
+      <a href="#contact">Contact <span>06</span></a>
+    </nav>
+    <a class="btn btn-primary btn-block" href="resume.pdf">Resume (PDF)</a>
+  </div>
 
-    <body>
-        <!-- HOME START-->
-        <section class="bg-home d-table w-100" style="background-image:url('images/IMG_2903.jpg')" id="home">
-            <div class="bg-overlay bg-over-image"></div>
-            <a id="video" class="player" data-property="{videoURL:'https://www.youtube.com/watch?v=cs83_-4v70c',containment:'#home', showControls:false, autoPlay:true, loop:true, mute:true, startAt:0, quality:'high'}"></a>
-            <div class="container">
-                <div class="row mt-5 mt-sm-0 justify-content-center">
-                    <div class="col-lg-12 text-center">
-                        <div class="title-heading">
-                            <img src="images/IMG_0968.jpg" class="img-fluid rounded-circle" alt="">
-                            <h1 class="heading text-primary mt-3">Owen Beckles</h1>
-                            <h6 class="sub-title text-light mb-10"><span class="element text-primary" data-elements="Full-Stack, Frontend, Backend"></span> Software Engineer</h6>
-                            <div class="mt-4">
-                                <a href="javascript:void(0)" class="btn btn-outline-primary rounded mb-2">Resume <i class="mdi mdi-download"></i></a>
-                                <div class="mt-20 custom-margin-top">
-                                <ul class="list-unstyled mt-20 mb-20 mt-sm-0 social-icon light-social-icon custom-margin-top">
-                                    <li class="list-inline-item"><a href="https://github.com/owenbeckles"><i class="mdi mdi-github-circle"></i></a></li>
-                                    <li class="list-inline-item"><a href="https://www.linkedin.com/in/becklesowen"><i class="mdi mdi-linkedin"></i></a></li>
-                                    <li class="list-inline-item"><a href="https://twitter.com/oobeckles"><i class="mdi mdi-twitter"></i></a></li>
-                                    <li class="list-inline-item"><a href="https://instagram.com/oobeckles"><i class="mdi mdi-instagram"></i></a></li>
-                                </ul>
-                            </div>
-                            </div>
-                        </div>
-                    </div><!--end col-->
-                </div><!--end row-->
-            </div><!--end container--> 
-            <a href="#about" data-scroll-nav="1" class="mouse-icon mouse-icon-white rounded-pill bg-transparent mouse-down">
-                <span class="wheel position-relative d-block mover"></span>
-            </a>
-        </section><!--end section-->
-        <!-- HOME END-->
-        
-        <!-- About Start -->
-        <section class="section pb-3" id="about">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-lg-5 col-md-5">
-                        <div class="about-hero">
-                            <img src="images/IMG_0567.jpeg" class="img-fluid mx-auto d-block about-tween position-relative" alt="">
-                        </div>
-                    </div><!--end col-->
+  <main id="main">
+    <section class="wrap hero" id="top">
+      <div class="hero-copy">
+        <p class="status"><span class="live" aria-hidden="true"></span>Atlanta, GA. Usually shipping after dark.</p>
+        <h1 aria-label="I build systems that hold up.">I build systems that <span class="accent" aria-hidden="true" data-phrase>hold up.</span><span class="caret accent" aria-hidden="true">_</span></h1>
+        <p class="lede">Backend and AI systems engineer. Over five years in, mostly working on the parts of the stack nobody sees until they break.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#work">See the work
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="resume.pdf">Resume (PDF)</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-outline" aria-hidden="true"></div>
+        <img src="assets/img/night.jpg" width="1119" height="1500" alt="Owen at his desk at night, code on two monitors, city lights behind" fetchpriority="high">
+        <div class="terminal" aria-label="A job running across four nodes, exactly once">
+          <p class="dim">$ orchestrate job 4471</p>
+          <div class="row" data-queue-row><span>node-01</span><span data-state="done">done</span></div>
+          <div class="row" data-queue-row><span>node-02</span><span data-state="running">running</span></div>
+          <div class="row" data-queue-row><span>node-03</span><span data-state="claimed">claimed</span></div>
+          <div class="row" data-queue-row><span>node-04</span><span data-state="pending">pending</span></div>
+          <p class="accent">ran exactly once. every time.</p>
+        </div>
+      </div>
+    </section>
 
-                    <div class="col-lg-7 col-md-7 mt-4 pt-2 mt-sm-0 pt-sm-0">
-                        <div class="section-title mb-0 ml-lg-5 ml-md-3">
-                            <h4 class="title text-primary mb-3">Owen Beckles</h4>
-                            <h6 class="designation mb-3">About<span class="text-primary"> Me</span></h6>
-                            <p class="text-muted">I'm a Full-Stack software engineer with a strong focus on front-end development. I have 3 years of professional experience, during which I've become highly proficient in <i><strong>Javascript</strong></i> (<i><strong>React.js</strong></i> and <i><strong>Next.js</strong></i>) and <i><strong>Typescript</strong></i>. My passion for front-end development drives me to stay informed of modern trends and techniques, which enables me to create highly interactive and user-friendly interfaces.</p>
-                            <p class="text-muted">In addition to my front-end expertise, I have experience working with backend technologies such as <i><strong>Ruby</strong></i> and <i><strong>Java</strong></i>, and I've also worked with infrastructure automation using tools like <i><strong>Puppet</strong></i> and <i><strong>AWS</strong></i>.</p>
-                            <p class="text-muted">Currently, I work primarily as a front-end developer at <a href="https://www.puppet.com/" style="color: #7c7f65;"><i><strong>Puppet</strong></i></a>, where I develop interactive, high-performing user interfaces using well-designed, testable code for our Continuous Delivery product. My experience in designing scalable architectures ensures that the solutions I deliver meet the needs of even the most complex projects.</p>
-                        </div>
-                    </div><!--end col-->
-                </div><!--end row-->
-            </div><!--end container-->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Clojure <i>/</i></span><span>PostgreSQL <i>/</i></span><span>Java <i>/</i></span><span>Go <i>/</i></span><span>Ruby <i>/</i></span><span>TypeScript <i>/</i></span><span>Python <i>/</i></span><span>Claude API <i>/</i></span><span>MCP <i>/</i></span><span>Quartz <i>/</i></span><span>GraphQL <i>/</i></span><span>ffmpeg <i>/</i></span><span>Docker <i>/</i></span><span>Vercel <i>/</i></span>
+        <span>Clojure <i>/</i></span><span>PostgreSQL <i>/</i></span><span>Java <i>/</i></span><span>Go <i>/</i></span><span>Ruby <i>/</i></span><span>TypeScript <i>/</i></span><span>Python <i>/</i></span><span>Claude API <i>/</i></span><span>MCP <i>/</i></span><span>Quartz <i>/</i></span><span>GraphQL <i>/</i></span><span>ffmpeg <i>/</i></span><span>Docker <i>/</i></span><span>Vercel <i>/</i></span>
+      </div>
+    </div>
 
-             <!-- Resume Start -->
-        <section class="section" id="resume">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-12 text-center">
-                        <div class="section-title">
-                            <h4 class="title title-line text-uppercase mb-4 pb-4">Work Experience</h4>
-                        </div>
-                    </div><!--end col-->
-                </div><!--end row-->
+    <section class="wrap split" id="path" aria-labelledby="path-title">
+      <div class="split-intro">
+        <p class="label">01 / the path</p>
+        <h2 id="path-title">I started at the top of the stack and kept digging.</h2>
+        <p class="body">My first years were interfaces. Then APIs. Now most of my time goes to concurrency, scheduling, and the AI systems that sit on top of all of it.</p>
+      </div>
+      <ol class="layers">
+        <li style="--step: 0"><span class="when">2021</span><span class="title">Interfaces</span><span class="stack">React  Next.js  Cypress</span></li>
+        <li style="--step: 1"><span class="when">2024</span><span class="title">APIs and services</span><span class="stack">Java  Go  GraphQL  OpenAPI</span></li>
+        <li style="--step: 2" class="deep"><span class="when">2025</span><span class="title">Concurrency and infra</span><span class="stack">Clojure  Ruby  PostgreSQL  Quartz</span></li>
+        <li style="--step: 3" class="ai"><span class="when">2025 to now</span><span class="title">AI systems</span><span class="stack">TypeScript  Claude  MCP  agents</span></li>
+      </ol>
+    </section>
 
-                <div class="row">
-                    <div class="col-12">
-                        <div class="main-icon rounded-pill text-center mt-4 pt-2">
-                            <i data-feather="star" class="fea icon-md-sm"></i>
-                        </div>
-                        <div class="timeline-page pt-2 position-relative">
-                            <div class="timeline-item mt-4">
-                                <div class="row">
-                                    <div class="col-lg-6 col-md-6 col-sm-6">
-                                        <div class="duration date-label-left border rounded p-2 pl-4 pr-4 position-relative shadow text-left">March 2024 - Current</div>
-                                    </div><!--end col-->
-                                    <div class="col-lg-6 col-md-6 col-sm-6">
-                                        <div class="event event-description-right rounded p-4 border float-left text-left">
-                                            <h5 class="title mb-0 text-capitalize">Software Engineer</h5>
-                                            <small class="company text-muted"><a href="https://www.puppet.com/">Puppet</a></small>
-                                            <ul class="timeline-subtitle mt-3 mb-0 text-muted">
-                                                <li>Develop and maintain the frontend of Continuous Delivery using TypeScript, focusing on enhancing UI components and resolving critical bugs</li>
-                                                <li>Collaborate on backend development using Java and Puppet, primarily addressing customer escalations and ensuring timely resolution of technical issues</li>
-                                            </ul>
-                                        </div>
-                                    </div><!--end col-->
-                                </div><!--end row-->
-                            </div><!--end timeline item-->
-                            <div class="timeline-item mt-4">
-                                <div class="row">
-                                    <div class="col-lg-6 col-md-6 col-sm-6">
-                                        <div class="duration date-label-left border rounded p-2 pl-4 pr-4 position-relative shadow text-left">September 2021 - March 2024</div>
-                                    </div><!--end col-->
-                                    <div class="col-lg-6 col-md-6 col-sm-6">
-                                        <div class="event event-description-right rounded p-4 border float-left text-left">
-                                            <h5 class="title mb-0 text-capitalize">Associate Software Engineer</h5>
-                                            <small class="company text-muted"><a href="https://www.puppet.com/">Puppet</a></small>
-                                            <ul class="timeline-subtitle mt-3 mb-0 text-muted">
-                                                <li>Had a prominent role as frontend developer in transitioning the Puppet Forge from Ruby to React with Next.js</li>
-                                                <li>Transformed the legacy Puppet Forge infrastructure on AWS into a sleek, scalable, and highly-available platform. Pioneered end-to-end testing with Cypress and executed comprehensive load testing using BlazeMeter for the new production environment</li>
-                                                <li>Worked directly with product and UX teams to define, plan, and estimate new features</li>
-                                            </ul>
-                                        </div>
-                                    </div><!--end col-->
-                                </div><!--end row-->
-                            </div><!--end timeline item-->
-                        </div><!--end timeline page-->
-                        <!-- TIMELINE END -->
-                    </div><!--end col-->
-                </div><!--end row-->
-            </div><!--end container-->
-        </section><!--end section-->   
-        <!-- Skill End -->
-        </section>
-        <!-- About end -->
+    <section class="wrap section" id="work" aria-labelledby="work-title">
+      <p class="label">02 / selected work</p>
+      <h2 id="work-title">Things I've built lately</h2>
 
-       <!-- Skill & CTA START -->
-       <section class="cta-full bg-light">
-        <div class="container-fluid">
-            <div class="row justify-content-center">
-               
-                <div class="col-lg-8" id="experience">
-                    <div class="cta-full-img-box justify-content-center">
-                        <div class="row justify-content-center">
-                            <div class="col-12 text-center">
-                                <div class="section-title">
-                                    <h4 class="title title-line text-uppercase mb-4 pb-4">Work Expertise</h4>
-                                    <p class="text-muted mx-auto para-desc mb-0">This section provides a comprehensive overview of the languages and technologies I am proficient in, based on my work experience. </p>
-                                </div>
-                            </div><!--end col-->
-                        </div><!--end row-->
-                        <section class="section pb-3" id="about">
-                            
+      <article class="featured">
+        <div>
+          <p class="label">featured</p>
+          <h3>Exactly-once job processing</h3>
+          <p class="body">A Postgres-backed work queue that lets any server in a cluster claim, stop and finish jobs. Row locks, generation counters and lease deadlines mean a late or duplicate result can't corrupt anything.</p>
+          <p class="tags">Clojure / PostgreSQL</p>
+        </div>
+        <div class="diagram" role="img" aria-label="Diagram: three servers claim work from one shared table">
+          <div class="servers"><span>server a</span><span>server b</span><span>server c</span></div>
+          <svg aria-hidden="true" width="220" height="44" viewBox="0 0 220 44" fill="none" stroke="#6F7380" stroke-width="1.5"><path d="M40 2v20h140V2M110 22v20" stroke-dasharray="4 4"/></svg>
+          <div class="table">
+            <p class="accent">work_items</p>
+            <div><span>node-01  gen 1</span><span data-state="done">done</span></div>
+            <div><span>node-02  gen 2</span><span data-state="running">running</span></div>
+            <div><span>node-03  gen 1</span><span data-state="claimed">claimed</span></div>
+            <div><span>node-04  gen 0</span><span data-state="pending">pending</span></div>
+          </div>
+        </div>
+      </article>
 
-                        <div class="row align-items-center">
-                            <div class="col-lg-3 col-md-4 col-12">
-                                <ul class="nav nav-pills flex-column px-0" id="pills-tab" role="tablist">
-                                    <li class="nav-item mt-4 pt-2">
-                                        <a class="nav-link rounded active" id="pills-cloud-tab" data-toggle="pill" href="#pills-cloud" role="tab" aria-controls="pills-cloud" aria-selected="false">
-                                            <div class="skill-container text-center pt-1 pb-1">
-                                                <h6 class="title mb-0">Frontend</h6>
-                                            </div>
-                                        </a><!--end nav link-->
-                                    </li><!--end nav item-->
-                                    
-                                    <li class="nav-item mt-4 pt-2">
-                                        <a class="nav-link rounded" id="pills-smart-tab" data-toggle="pill" href="#pills-smart" role="tab" aria-controls="pills-smart" aria-selected="false">
-                                            <div class="skill-container text-center pt-1 pb-1">
-                                                <h6 class="title mb-0">Backend</h6>
-                                            </div>
-                                        </a><!--end nav link-->
-                                    </li><!--end nav item-->
-                                    
-                                    <li class="nav-item mt-4 pt-2">
-                                        <a class="nav-link rounded" id="pills-apps-tab" data-toggle="pill" href="#pills-apps" role="tab" aria-controls="pills-apps" aria-selected="false">
-                                            <div class="skill-container text-center pt-1 pb-1">
-                                                <h6 class="title mb-0">Infrastructure/Cloud Services</h6>
-                                            </div>
-                                        </a><!--end nav link-->
-                                    </li><!--end nav item-->
-                                </ul><!--end nav pills-->
-                            </div><!--end col-->
-                            
+      <div class="cards-head"><span>More work</span><span class="swipe mono dim">swipe <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      <div class="cards">
+        <article class="card">
+          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <h3>One scheduler for five services</h3>
+          <p>Moved scheduled jobs off in-memory timers on every instance and onto a shared, database-backed scheduler. Each job now runs exactly once across the cluster.</p>
+          <p class="tags">Clojure / Quartz</p>
+        </article>
+        <article class="card">
+          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4h12v17M3 21h18M14 12h.01"/></svg>
+          <h3>Agents with one guarded door</h3>
+          <p>A multi-agent setup where agents share context but can only write to outside systems through a single path, with rate limits and an audit log of every write.</p>
+          <p class="tags">TypeScript / Claude API / MCP</p>
+        </article>
+        <article class="card">
+          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></svg>
+          <h3>Ask your data in plain English</h3>
+          <p>Pipelines that compare every item against a peer group and record the evidence behind each finding, plus an MCP server so anyone can ask it questions from Claude.</p>
+          <p class="tags">TypeScript / PostgreSQL / MCP</p>
+        </article>
+        <article class="card">
+          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M18 5l2 2"/></svg>
+          <h3>SSH and NETCONF host-key checks</h3>
+          <p>Host-key verification shared by four codebases, with a backward-compatible default and integration tests against simulated network devices.</p>
+          <p class="tags">Ruby / containerlab</p>
+        </article>
+        <article class="card">
+          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10"/></svg>
+          <h3>Video automation</h3>
+          <p>Clipping live streams while they run, template-driven graphics, and an editing pipeline that cuts on word boundaries using forced alignment.</p>
+          <p class="tags">Python / ffmpeg / Whisper</p>
+        </article>
+        <article class="card card-stat">
+          <p class="big">317</p>
+          <p>merged pull requests in 15 weeks, on a platform I built and run on my own.</p>
+        </article>
+      </div>
+    </section>
 
-                            <div class="col-lg-9 col-md-8 col-12">
-                                <div class="tab-content pl-lg-4" id="pills-tabContent">
-                                    <div class="tab-pane fade show active" id="pills-cloud" role="tabpanel" aria-labelledby="pills-cloud-tab">
-                                        <div class="progress-box mt-4 pt-2">
-                                            <h6 class="font-weight-normal">Javascript</h6>
-                                            <div class="progress">
-                                                <div class="progress-bar position-relative bg-primary" style="width:90%;">
-                                                    <div class="progress-value d-block text-dark h6">90%</div>
-                                                </div>
-                                            </div>
-                                        </div><!--end process box-->
-                                        <div class="progress-box mt-4 pt-2">
-                                            <h6 class="font-weight-normal">Next.js</h6>
-                                            <div class="progress">
-                                                <div class="progress-bar position-relative bg-primary" style="width:90%;">
-                                                    <div class="progress-value d-block text-dark h6">90%</div>
-                                                </div>
-                                            </div>
-                                        </div><!--end process box-->
-                                        <div class="progress-box mt-4 pt-2">
-                                            <h6 class="font-weight-normal">React.js</h6>
-                                            <div class="progress">
-                                                <div class="progress-bar position-relative bg-primary" style="width:80%;">
-                                                    <div class="progress-value d-block text-dark h6">80%</div>
-                                                </div>
-                                            </div>
-                                        </div><!--end process box-->
-                                        <div class="progress-box mt-4 pt-2">
-                                            <h6 class="font-weight-normal">Cypress</h6>
-                                            <div class="progress">
-                                                <div class="progress-bar position-relative bg-primary" style="width:85%;">
-                                                    <div class="progress-value d-block text-dark h6">85%</div>
-                                                </div>
-                                            </div>
-                                        </div><!--end process box-->
-                                        <div class="progress-box mt-4 pt-2">
-                                            <h6 class="font-weight-normal">HTML5</h6>
-                                            <div class="progress">
-                                                <div class="progress-bar position-relative bg-primary" style="width:88%;">
-                                                    <div class="progress-value d-block text-dark h6">88%</div>
-                                                </div>
-                                            </div>
-                                        </div><!--end process box-->
-                                        <div class="progress-box mt-4 pt-2">
-                                            <h6 class="font-weight-normal">CSS3</h6>
-                                            <div class="progress">
-                                                <div class="progress-bar position-relative bg-primary" style="width:75%;">
-                                                    <div class="progress-value d-block text-dark h6">75%</div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div><!--end teb pane-->
-                                    
-                                    <div class="tab-pane fade" id="pills-smart" role="tabpanel" aria-labelledby="pills-smart-tab">
-                                        <div class="progress-box mt-4 pt-2">
-                                            <h6 class="font-weight-normal">Ruby</h6>
-                                            <div class="progress">
-                                                <div class="progress-bar position-relative bg-primary" style="width:70%;">
-                                                    <div class="progress-value d-block text-dark h6">70%</div>
-                                                </div>
-                                            </div>
-                                        </div><!--end process box-->
-                                        <div class="progress-box mt-4 pt-2">
-                                            <h6 class="font-weight-normal">PostgreSQL</h6>
-                                            <div class="progress">
-                                                <div class="progress-bar position-relative bg-primary" style="width:75%;">
-                                                    <div class="progress-value d-block text-dark h6">75%</div>
-                                                </div>
-                                            </div>
-                                        </div><!--end process box-->
-                                        <div class="progress-box mt-4 pt-2">
-                                            <h6 class="font-weight-normal">Node.js</h6>
-                                            <div class="progress">
-                                                <div class="progress-bar position-relative bg-primary" style="width:90%;">
-                                                    <div class="progress-value d-block text-dark h6">90%</div>
-                                                </div>
-                                            </div>
-                                        </div><!--end process box-->
-                                    </div><!--end teb pane-->
+    <section class="wrap how" aria-labelledby="how-title">
+      <img src="assets/img/desk.jpg" width="1170" height="655" alt="Owen at his desk during the day, plants and a city print behind him" loading="lazy">
+      <div>
+        <p class="label">03 / how I work</p>
+        <h2 id="how-title">Boring on purpose.</h2>
+        <ol class="principles">
+          <li><span class="num" aria-hidden="true">01</span><div><h3>Design it first</h3><p>I write down what I'm building and why before I write the code.</p></div></li>
+          <li><span class="num" aria-hidden="true">02</span><div><h3>Test everything</h3><p>If it isn't tested, I don't trust it. That goes double for code an AI helped write.</p></div></li>
+          <li><span class="num" aria-hidden="true">03</span><div><h3>Leave it simpler</h3><p>The best change makes the system smaller and easier to reason about.</p></div></li>
+        </ol>
+      </div>
+    </section>
 
-                                    <div class="tab-pane fade" id="pills-apps" role="tabpanel" aria-labelledby="pills-apps-tab">
-                                        <div class="progress-box mt-4 pt-2">
-                                            <h6 class="font-weight-normal">Amazon Web Services</h6>
-                                            <div class="progress">
-                                                <div class="progress-bar position-relative bg-primary" style="width:85%;">
-                                                    <div class="progress-value d-block text-dark h6">85%</div>
-                                                </div>
-                                            </div>
-                                        </div><!--end process box-->
-                                        <div class="progress-box mt-4 pt-2">
-                                            <h6 class="font-weight-normal">BlazeMeter</h6>
-                                            <div class="progress">
-                                                <div class="progress-bar position-relative bg-primary" style="width:80%;">
-                                                    <div class="progress-value d-block text-dark h6">80%</div>
-                                                </div>
-                                            </div>
-                                        </div><!--end process box-->
-                                        <div class="progress-box mt-4 pt-2">
-                                            <h6 class="font-weight-normal">Terraform</h6>
-                                            <div class="progress">
-                                                <div class="progress-bar position-relative bg-primary" style="width:45%;">
-                                                    <div class="progress-value d-block text-dark h6">45%</div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div><!--end teb pane-->
-                                </div><!--end tab content-->
-                            </div><!--end col-->
-                        </div> <!-- end row --> 
-                    </div> <!-- end about detail -->
-                </div> <!-- end col -->        
-            </div><!--end row-->
-        </div><!--end container fluid-->
-    </section><!--end section-->   
-    <!-- Skill & CTA End -->
+    <section class="wrap section" id="experience" aria-labelledby="exp-title">
+      <p class="label">04 / experience</p>
+      <h2 id="exp-title">Where I've been</h2>
+      <div class="jobs">
+        <div class="job">
+          <button type="button" aria-expanded="true" aria-controls="job-1" data-acc>
+            <span class="job-when"><span class="dot now" aria-hidden="true"></span>2024 to now</span>
+            <span class="job-role"><span class="role">Software Engineer</span><span class="where">Puppet (Perforce Software)</span></span>
+            <span class="job-stack">Clojure  Java  Go  Ruby</span>
+            <span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </button>
+          <div class="job-panel" id="job-1">
+            <ul>
+              <li>Designing a Postgres-backed work queue so any server in a cluster can claim, stop and finish jobs.</li>
+              <li>Moved scheduled jobs in five services onto a shared, database-backed scheduler, so each one runs exactly once.</li>
+              <li>Built SSH and NETCONF host-key verification shared by four codebases.</li>
+              <li>Closed out penetration-test findings: auth, CSRF, access control and password policy.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="job">
+          <button type="button" aria-expanded="false" aria-controls="job-2" data-acc>
+            <span class="job-when"><span class="dot now" aria-hidden="true"></span>2025 to now</span>
+            <span class="job-role"><span class="role">AI Systems Engineer (contract)</span><span class="where">The Rollup</span></span>
+            <span class="job-stack">TypeScript  Claude  MCP  Postgres</span>
+            <span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </button>
+          <div class="job-panel" id="job-2" hidden>
+            <ul>
+              <li>Sole engineer behind the company's internal platform, built from scratch.</li>
+              <li>Data pipelines that compare each piece of content with similar content and record the evidence behind every finding.</li>
+              <li>An MCP server and Claude Skills so non-technical staff can ask questions of the data in plain English.</li>
+              <li>A multi-agent setup with one guarded path to outside systems, plus live-stream clipping and video automation.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="job">
+          <button type="button" aria-expanded="false" aria-controls="job-3" data-acc>
+            <span class="job-when"><span class="dot" aria-hidden="true"></span>2021 to 2024</span>
+            <span class="job-role"><span class="role">Associate Software Engineer</span><span class="where">Puppet</span></span>
+            <span class="job-stack">TypeScript  Ruby  Next.js</span>
+            <span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </button>
+          <div class="job-panel" id="job-3" hidden>
+            <ul>
+              <li>Migrated a legacy Ruby web app to Next.js and owned its authentication flow.</li>
+              <li>Took over a public Ruby gem and shipped its next major release.</li>
+              <li>Built a GDPR data-deletion workflow and added end-to-end and load testing.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="job">
+          <button type="button" aria-expanded="false" aria-controls="job-4" data-acc>
+            <span class="job-when"><span class="dot" aria-hidden="true"></span>2017 to 2021</span>
+            <span class="job-role"><span class="role">B.S. Computer Science, then App Academy</span><span class="where">Georgia State University</span></span>
+            <span class="job-stack">Education</span>
+            <span class="chev" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </button>
+          <div class="job-panel" id="job-4" hidden>
+            <ul>
+              <li>B.S. in Computer Science, Georgia State University, 2017 to 2020.</li>
+              <li>Full-Stack Web Development, App Academy, 2020 to 2021.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <!-- About Start -->
-    <section class="section pb-3" id="technologies">
+    <section class="wrap about" id="about" aria-labelledby="about-title">
+      <div class="about-photo">
+        <img src="assets/img/portrait.jpg" width="1074" height="1200" alt="Portrait of Owen smiling, next to a large plant" loading="lazy">
+        <span class="sticker">hi, I'm Owen</span>
+      </div>
+      <div>
+        <p class="label" id="about-title">05 / about</p>
+        <p class="pull">I picked up Java, Ruby and Clojure mostly because something needed fixing and I was the one handed it.</p>
+        <p class="body">I'm a software engineer in Atlanta. Most of my work now is backend: job scheduling, concurrency, and making sure work doesn't run twice or get lost when a server goes down. For the past year I've also been building AI systems from scratch.</p>
+        <p class="body">I use AI coding tools every day, but everything still gets a design doc, tests and a review before it ships. Off the clock I'm usually looking after a lot of plants.</p>
+      </div>
+    </section>
 
-        <div class="container mt-50">
-            <div class="row justify-content-center">
-                <div class="col-12 text-center">
-                    <div class="section-title">
-                        <h4 class="title title-line text-uppercase mb-4 pb-4">Technologies</h4>
-                    </div>
-                </div><!--end col-->
-            </div><!--end row-->
-            
-            <div class="row">
-                <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
-                    <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
-                        <div class="hobbies d-flex align-items-center">
-                            <div class="text-center rounded-pill mr-4">
-                                <i class="fa-brands fa-square-js fa-2xl mt-4 icon fea icon-md-sm" style="color: #000000;"></i>
-                            </div>
-                            <div class="content">
-                                <h6 class="title mb-0">Javascript</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-                
-                <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
-                    <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
-                        <div class="hobbies d-flex align-items-center">
-                            <div class="text-center rounded-pill mr-4">
-                                <i class="fa-brands fa-react fa-2xl mt-4 icon fea icon-md-sm"></i>
-                            </div>
-                            <div class="content">
-                                <h6 class="title mb-0">React.js</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-                
-                <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
-                    <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
-                        <div class="hobbies d-flex align-items-center">
-                            <div class="text-center rounded-pill mr-4">
-                                <i class="fa-brands fa-python fa-2xl mt-4 icon fea icon-md-sm"></i>
-                            </div>
-                            <div class="content">
-                                <h6 class="title mb-0">Python</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-                
-                <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
-                    <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
-                        <div class="hobbies d-flex align-items-center">
-                            <div class="text-center rounded-pill mr-4">
-                                <i class="fa-brands fa-node fa-2xl mt-4 icon fea icon-md-sm"></i>
-                            </div>
-                            <div class="content">
-                                <h6 class="title mb-0">Node.js</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-                
-                <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
-                    <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
-                        <div class="hobbies d-flex align-items-center">
-                            <div class="text-center rounded-pill mr-4">
-                                <i class="fa-brands fa-git-alt fa-2xl mt-4 icon fea icon-md-sm"></i>
-                            </div>
-                            <div class="content">
-                                <h6 class="title mb-0">Git</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-                
-                <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
-                    <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
-                        <div class="hobbies d-flex align-items-center">
-                            <div class="text-center rounded-pill mr-4">
-                                <i class="fa-brands fa-aws fa-2xl mt-4 icon fea icon-md-sm"></i>
-                            </div>
-                            <div class="content">
-                                <h6 class="title mb-0">Amazon Web Services</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-                
-                <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
-                    <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
-                        <div class="hobbies d-flex align-items-center">
-                            <div class="text-center rounded-pill mr-4">
-                                <i class="fa-brands fa-sketch fa-2xl mt-4 icon fea icon-md-sm"></i>
-                            </div>
-                            <div class="content">
-                                <h6 class="title mb-0">Ruby</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-                
-                <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
-                    <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
-                        <div class="hobbies d-flex align-items-center">
-                            <div class="text-center rounded-pill mr-4">
-                                <i class="fa-brands fa-bootstrap fa-2xl mt-4 icon fea icon-md-sm"></i>
-                            </div>
-                            <div class="content">
-                                <h6 class="title mb-0">Bootstrap</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-                
-                <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
-                    <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
-                        <div class="hobbies d-flex align-items-center">
-                            <div class="text-center rounded-pill mr-4">
-                                <i class="fa-brands fa-html5 fa-2xl mt-4 icon fea icon-md-sm"></i>
-                            </div>
-                            <div class="content">
-                                <h6 class="title mb-0">HTML5</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-                
-                <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
-                    <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
-                        <div class="hobbies d-flex align-items-center">
-                            <div class="text-center rounded-pill mr-4">
-                                <i class="fa-brands fa-css3 fa-2xl mt-4 icon fea icon-md-sm"></i>
-                            </div>
-                            <div class="content">
-                                <h6 class="title mb-0">CSS3</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-                
-                <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
-                    <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
-                        <div class="hobbies d-flex align-items-center">
-                            <div class="text-center rounded-pill mr-4">
-                                <i class="fa-brands fa-docker fa-2xl mt-4 icon fea icon-md-sm"></i>
-                            </div>
-                            <div class="content">
-                                <h6 class="title mb-0">Docker</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-                
-                <div class="col-lg-3 col-md-4 col-12 mt-4 pt-2">
-                    <div class="interests-desc bg-light position-relative px-2 py-3 rounded">
-                        <div class="hobbies d-flex align-items-center">
-                            <div class="text-center rounded-pill mr-4">
-                                <i class="fa-brands fa-yarn fa-2xl mt-4 icon fea icon-md-sm"></i>
-                            </div>
-                            <div class="content">
-                                <h6 class="title mb-0">Yarn</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-            </div>
-        </div><!--end container-->
-    
+    <section class="wrap contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Got a system that <br>has to hold up? <br><span class="accent">Let's talk.</span></h2>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:owen.beckles@outlook.com">owen.beckles@outlook.com</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/becklesowen/">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/owenbeckles">GitHub</a>
+      </div>
+    </section>
+  </main>
 
-    
-
-       <!-- Blog Start -->
-       <section class="section bg-light mt-100" id="projects">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-12 text-center">
-                    <div class="section-title">
-                        <h4 class="title title-line text-uppercase mb-4 pb-4">My Portfolio</h4>
-                        <p class="text-muted mx-auto para-desc mb-0">A showcase of my passion, skills, and expertise in the world of technology and design. This section offers a glimpse into my journey as a professional and the projects I have undertaken.</p>
-                    </div>
-                </div><!--end col-->
-            </div><!--end row-->
-
-            <div class="row justify-content-center">
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div class="blog-post rounded shadow">
-                        <img src="images/evergreen.png" class="img-fluid rounded-top" alt="">
-                        <div class="content pt-4 pb-4 p-3">
-                            <ul class="list-unstyled d-flex justify-content-between post-meta">
-                                <li><i data-feather="user" class="fea icon-sm mr-1"></i><a href="javascript:void(0)" class="text-dark">Owen Beckles</a></li> 
-                                <li><i data-feather="smartphone" class="fea icon-sm mr-1"></i><a href="javascript:void(0)" class="text-dark">Evergreen</a></li>                                    
-                            </ul>  
-                            <h5 class="mb-3"><a href="evergreen.html" class="title text-dark">A mobile app designed for plant lovers and enthusiasts. </a></h5> 
-                            <ul class="list-unstyled mb-0 pt-3 border-top d-flex justify-content-between">
-                                <li><a href="evergreen.html" class="text-dark">Read More <i data-feather="chevron-right" class="fea icon-sm"></i></a></li>
-                                <li><i class="mdi mdi-calendar-edit mr-1"></i><strong>Under Construction</strong></li>
-                            </ul>
-                        </div><!--end content-->
-                    </div><!--end blog post-->
-                </div><!--end col-->
-            </div><!--end row-->
-        </div><!--end container-->
-    </section><!--end section-->
-    <!-- Blog Start -->
-
-        <!-- Footer Start -->
-        <footer class="footer">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-12 text-center">
-                        <a href="#"><img height="20" alt=""></a>
-                        <ul class="list-unstyled mb-0 mt-4 social-icon">
-                            <li class="list-inline-item"><a href="https://github.com/owenbeckles"><i class="mdi mdi-github-circle"></i></a></li>
-                            <li class="list-inline-item"><a href="https://www.linkedin.com/in/becklesowen"><i class="mdi mdi-linkedin"></i></a></li>
-                            <li class="list-inline-item"><a href="https://twitter.com/oobeckles"><i class="mdi mdi-twitter"></i></a></li>
-                            <li class="list-inline-item"><a href="https://instagram.com/oobeckles"><i class="mdi mdi-instagram"></i></a></li>
-                        </ul>
-                    </div><!--end col-->
-                </div><!--end row-->
-            </div><!--end container-->
-        </footer><!--end footer-->
-        <!-- Footer End -->
-        
-        <!-- Back to top -->
-        <a href="#" class="back-to-top rounded text-center" id="back-to-top"> 
-            <i class="mdi mdi-chevron-up d-block"> </i> 
-        </a>
-        <!-- Back to top -->
-        
-        <!-- javascript -->
-        <script src="js/jquery-3.5.1.min.js"></script>
-        <script src="js/bootstrap.bundle.min.js"></script>
-        <script src="js/jquery.easing.min.js"></script>
-        <script src="js/scrollspy.min.js"></script>
-        <!-- SLIDER -->
-        <script src="js/owl.carousel.min.js "></script>
-        <!-- Magnific Popup -->
-        <script src="js/jquery.magnific-popup.min.js"></script>
-        <script src="js/isotope.js"></script>
-        <script src="js/portfolio-filter.js"></script> 
-        <script src="js/magnific.init.js"></script> 
-        <!-- Contact -->
-        <script src="js/contact.js"></script>
-        <!-- Counter -->
-        <script src="js/counter.init.js"></script>
-        <!-- Tweenmax Js -->
-        <script src="js/jquery-twennmax.js"></script>
-        <script src="js/TweenMax.min.js"></script>
-        <script src="js/jquery-twennmax.init.js"></script>
-        <!-- Feather icon -->
-        <script src="js/feather.min.js"></script>
-        <!-- Switcher -->
-        <script src="js/switcher.js"></script>
-        <!-- Text rotate -->
-	    <script src="js/jquery.simple-text-rotator.js"></script>
-	    <script src="js/textrotate.init.js"></script>
-        <!-- Video -->
-        <script src="js/jquery.mb.YTPlayer.js"></script> 
-        <script src="js/YTplayer.init.js"></script> 
-        <!-- Switcher -->
-        <script src="js/switcher.js"></script>
-        <!-- Main Js -->
-        <script src="js/app.js"></script>
-                <!-- Typed -->
-                <script src="js/typed.js"></script>
-                <script src="js/typed.init.js"></script>
-    </body>
-
+  <footer class="wrap site-footer">
+    <span>owenbeckles.github.io</span>
+    <span>Built by hand. Tested before it shipped.</span>
+  </footer>
+</body>
 </html>
