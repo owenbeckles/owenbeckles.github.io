@@ -70,13 +70,13 @@
       <div class="hero-photo">
         <div class="photo-outline" aria-hidden="true"></div>
         <img src="assets/img/night.jpg" width="1119" height="1500" alt="Owen at his desk at night, code on two monitors, city lights behind" fetchpriority="high">
-        <div class="terminal" aria-label="A job running across four nodes, exactly once">
+        <div class="terminal" aria-label="A job running across four nodes, each step claimed by one server">
           <p class="dim">$ orchestrate job 4471</p>
           <div class="row" data-queue-row><span>node-01</span><span data-state="done">done</span></div>
           <div class="row" data-queue-row><span>node-02</span><span data-state="running">running</span></div>
           <div class="row" data-queue-row><span>node-03</span><span data-state="claimed">claimed</span></div>
           <div class="row" data-queue-row><span>node-04</span><span data-state="pending">pending</span></div>
-          <p class="accent">ran exactly once. every time.</p>
+          <p class="accent">no double claims. no stale results.</p>
         </div>
       </div>
     </section>
@@ -109,8 +109,8 @@
       <article class="featured">
         <div>
           <p class="label">featured</p>
-          <h3>Exactly-once job processing</h3>
-          <p class="body">A Postgres-backed work queue that lets any server in a cluster claim, stop and finish jobs. Row locks, generation counters and lease deadlines mean a late or duplicate result can't corrupt anything.</p>
+          <h3>Cluster-safe job processing</h3>
+          <p class="body">The core of a Postgres-backed work queue that lets any server in a cluster claim, stop and finish jobs. Row locks, generation counters and lease deadlines mean a late or duplicate result can't corrupt anything.</p>
           <p class="tags">Clojure / PostgreSQL</p>
         </div>
         <div class="diagram" role="img" aria-label="Diagram: three servers claim work from one shared table">
@@ -131,13 +131,13 @@
         <article class="card">
           <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
           <h3>One scheduler for five services</h3>
-          <p>Moved scheduled jobs off in-memory timers on every instance and onto a shared, database-backed scheduler. Each job now runs exactly once across the cluster.</p>
+          <p>Moved scheduled jobs off in-memory timers on every instance and onto a shared, database-backed scheduler. Schedules now survive restarts, and only one instance fires each run.</p>
           <p class="tags">Clojure / Quartz</p>
         </article>
         <article class="card">
           <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4h12v17M3 21h18M14 12h.01"/></svg>
           <h3>Agents with one guarded door</h3>
-          <p>A multi-agent setup where agents share context but can only write to outside systems through a single path, with rate limits and an audit log of every write.</p>
+          <p>A multi-agent setup where agents read through scoped tools and can only write to Jira through a single path, with rate limits, dry runs and an audit log of every write.</p>
           <p class="tags">TypeScript / Claude API / MCP</p>
         </article>
         <article class="card">
@@ -149,7 +149,7 @@
         <article class="card">
           <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M18 5l2 2"/></svg>
           <h3>SSH and NETCONF host-key checks</h3>
-          <p>Host-key verification shared by four codebases, with a backward-compatible default and integration tests against simulated network devices.</p>
+          <p>Host-key verification shipped across four repositories, with a backward-compatible default and integration tests against simulated network devices.</p>
           <p class="tags">Ruby / containerlab</p>
         </article>
         <article class="card">
@@ -191,10 +191,10 @@
           </button>
           <div class="job-panel" id="job-1">
             <ul>
-              <li>Designing a Postgres-backed work queue so any server in a cluster can claim, stop and finish jobs.</li>
-              <li>Moved scheduled jobs in five services onto a shared, database-backed scheduler, so each one runs exactly once.</li>
-              <li>Built SSH and NETCONF host-key verification shared by four codebases.</li>
-              <li>Closed out penetration-test findings: auth, CSRF, access control and password policy.</li>
+              <li>Built the core of a Postgres-backed work queue so any server in a cluster can claim, stop and finish jobs.</li>
+              <li>Moved five services onto a shared, database-backed scheduler, so schedules survive restarts and only one instance fires each run.</li>
+              <li>Built SSH and NETCONF host-key verification across four repositories.</li>
+              <li>Fixed penetration-test findings: auth, CSRF, server-side access control and a credential leak through redirects.</li>
             </ul>
           </div>
         </div>
@@ -209,8 +209,8 @@
             <ul>
               <li>Sole engineer behind the company's internal platform, built from scratch.</li>
               <li>Data pipelines that compare each piece of content with similar content and record the evidence behind every finding.</li>
-              <li>An MCP server and Claude Skills so non-technical staff can ask questions of the data in plain English.</li>
-              <li>A multi-agent setup with one guarded path to outside systems, plus live-stream clipping and video automation.</li>
+              <li>An MCP server and a Claude Skill so non-technical staff can ask questions of the data in plain English.</li>
+              <li>A multi-agent setup with one guarded path for writing to Jira, plus live-stream clipping and video automation.</li>
             </ul>
           </div>
         </div>
@@ -223,10 +223,10 @@
           </button>
           <div class="job-panel" id="job-3" hidden>
             <ul>
-              <li>Moved the Puppet Forge's core user flows to Next.js and became the owner of its authentication.</li>
-              <li>Owned account security and privacy: GDPR right-to-erasure, CSRF protection, session expiry and bot protection.</li>
-              <li>Built load testing and end-to-end coverage for the Forge web app and API.</li>
-              <li>Took over the puppet_forge Ruby gem and shipped its 5.0.0 major release.</li>
+              <li>Moved the Puppet Forge's module publishing, release deletion and password reset to Next.js, then took ownership of its auth flows.</li>
+              <li>Owned account security: CSRF protection, signing users out of other sessions after a password change, bot protection at signup and GDPR erasure requests.</li>
+              <li>Built end-to-end tests for every legacy nginx route, and set up load testing for the Forge web app and API.</li>
+              <li>Maintained the puppet_forge Ruby gem: reviewed and merged community contributions and released 5.0.0 and 5.0.1.</li>
             </ul>
           </div>
         </div>

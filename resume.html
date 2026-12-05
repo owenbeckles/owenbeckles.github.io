@@ -89,22 +89,22 @@
           <div class="job-head"><p class="role">Software Engineer</p><span class="when">Mar 2024 to present</span></div>
           <p class="where">Puppet (Perforce Software), Remote</p>
           <ul>
-            <li>Designing a Postgres-backed work queue so jobs can be claimed, stopped and finished correctly from any server in a cluster. It uses row locks, generation counters and lease deadlines, so late or duplicate results can't corrupt state.</li>
-            <li>Moved scheduled jobs in five services off in-memory timers and onto a shared, database-backed scheduler, so each job runs exactly once across the cluster.</li>
-            <li>Built SSH and NETCONF host-key verification used by four codebases, with a backward-compatible default and integration tests against simulated network devices.</li>
-            <li>Fixed findings from a security penetration test: auth middleware, CSRF protection, access control, password policy and vulnerable dependencies.</li>
-            <li>Designed REST APIs that turn upstream failures into clear, actionable errors, and that check token expiry across three OAuth providers without blocking the page.</li>
-            <li>Led a dual product release and two major framework upgrades.</li>
+            <li>Built the core of a Postgres-backed work queue so jobs can be claimed, stopped and finished from any server, using row locks, generation counters and lease deadlines so late or duplicate results can't corrupt state.</li>
+            <li>Moved five services off in-memory timers onto a shared, database-backed scheduler, so schedules survive restarts and only one instance fires each run.</li>
+            <li>Built SSH and NETCONF host-key verification across four repositories, with a backward-compatible default and tests against simulated network devices.</li>
+            <li>Fixed findings from a security penetration test: auth middleware, CSRF protection, server-side access control and a credential leak through redirects.</li>
+            <li>Designed API error handling that turns source-control failures into clear, actionable errors, and added token-expiry checks for GitHub, GitHub Enterprise and GitLab, with time limits so a slow provider can't hang the page.</li>
+            <li>Owned a dual product release and upgrades to React 18 and Node 24.</li>
           </ul>
         </div>
         <div class="job">
           <div class="job-head"><p class="role">Associate Software Engineer</p><span class="when">Sep 2021 to Mar 2024</span></div>
           <p class="where">Puppet, Remote</p>
           <ul>
-            <li>Moved the Puppet Forge's core user flows (module publishing, release management and account sign-in) from a legacy stack to Next.js, and became the owner of its authentication.</li>
-            <li>Owned account security and privacy on the Forge: GDPR right-to-erasure across the web app and API, CSRF protection, session expiry on password reset and bot protection at signup.</li>
-            <li>Built load testing for the Forge web app and API, plus end-to-end coverage that let routing move out of nginx config and into tested application code.</li>
-            <li>Took over maintainership of puppet_forge, the public Ruby client for the Forge API, and shipped its 5.0.0 major release.</li>
+            <li>Moved the Puppet Forge's module publishing, release deletion and password reset from a legacy stack to Next.js, then took ownership of its auth flows.</li>
+            <li>Owned account security on the Forge: standardized CSRF protection, logged users out of other sessions after a password change, added server-verified bot protection at signup, and handled GDPR erasure requests.</li>
+            <li>Built end-to-end tests for every legacy nginx route so routing could move into tested, versioned code, and set up load testing for the web app and API.</li>
+            <li>Maintained puppet_forge, the public Ruby client for the Forge API: reviewed and merged community contributions and released 5.0.0 and 5.0.1.</li>
             <li>Moved to Continuous Delivery for Puppet Enterprise in late 2023 and shipped its first features within weeks, including job reruns and pull request gates.</li>
           </ul>
         </div>
@@ -113,8 +113,8 @@
           <p class="where">The Rollup, Remote</p>
           <ul>
             <li>Sole engineer behind the company's internal platform, built from scratch: analytics, client workflows, media tools and AI agents.</li>
-            <li>Built data pipelines for video and social metrics, plus an MCP server and Claude Skills so non-technical staff can query that data in plain English.</li>
-            <li>Designed a multi-agent setup where agents share context but can only write to outside systems through one guarded path, with rate limits and an audit log.</li>
+            <li>Built data pipelines for video and social metrics, plus an MCP server and a Claude Skill so non-technical staff can query that data in plain English.</li>
+            <li>Designed a multi-agent setup where agents can only write to Jira through one guarded path, with rate limits, dry runs and an audit log.</li>
           </ul>
         </div>
       </main>
