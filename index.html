@@ -12,12 +12,25 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    // Turn on the motion layer before first paint, unless reduced motion is set.
+    // If motion.js never runs, take it off again so nothing stays hidden.
+    (function (root) {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('fx');
+      window.addEventListener('load', function () {
+        if (!window.motionReady) root.classList.remove('fx', 'fx-fine');
+      });
+    })(document.documentElement);
+  </script>
   <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <canvas class="field" aria-hidden="true"></canvas>
 
   <header class="wrap site-header">
     <a class="brand" href="#top" aria-label="Owen Beckles, home">
@@ -58,7 +71,7 @@
     <section class="wrap hero" id="top">
       <div class="hero-copy">
         <p class="status"><span class="live" aria-hidden="true"></span>Atlanta, GA. Usually shipping after dark.</p>
-        <h1 aria-label="I build systems that hold up.">I build systems that <span class="accent" aria-hidden="true" data-phrase>hold up.</span><span class="caret accent" aria-hidden="true">_</span></h1>
+        <h1 aria-label="I build systems that hold up."><span class="w" style="--i: 0">I</span> <span class="w" style="--i: 1">build</span> <span class="w" style="--i: 2">systems</span> <span class="w" style="--i: 3">that</span> <span class="accent" aria-hidden="true" data-phrase>hold up.</span><span class="caret accent" aria-hidden="true">_</span></h1>
         <p class="lede">Backend and AI systems engineer. Over five years in, mostly working on the parts of the stack nobody sees until they break.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#work">See the work
@@ -83,18 +96,18 @@
 
     <div class="marquee" aria-hidden="true">
       <div class="marquee-track">
-        <span>Clojure <i>/</i></span><span>PostgreSQL <i>/</i></span><span>Java <i>/</i></span><span>Go <i>/</i></span><span>Ruby <i>/</i></span><span>TypeScript <i>/</i></span><span>Python <i>/</i></span><span>Claude API <i>/</i></span><span>MCP <i>/</i></span><span>Quartz <i>/</i></span><span>GraphQL <i>/</i></span><span>ffmpeg <i>/</i></span><span>Docker <i>/</i></span><span>Vercel <i>/</i></span>
-        <span>Clojure <i>/</i></span><span>PostgreSQL <i>/</i></span><span>Java <i>/</i></span><span>Go <i>/</i></span><span>Ruby <i>/</i></span><span>TypeScript <i>/</i></span><span>Python <i>/</i></span><span>Claude API <i>/</i></span><span>MCP <i>/</i></span><span>Quartz <i>/</i></span><span>GraphQL <i>/</i></span><span>ffmpeg <i>/</i></span><span>Docker <i>/</i></span><span>Vercel <i>/</i></span>
+        <span>Clojure <i>/</i></span><span class="serif">PostgreSQL <i>/</i></span><span>Java <i>/</i></span><span class="serif">Go <i>/</i></span><span>Ruby <i>/</i></span><span class="serif">TypeScript <i>/</i></span><span>Python <i>/</i></span><span class="serif">Claude API <i>/</i></span><span>MCP <i>/</i></span><span class="serif">Quartz <i>/</i></span><span>GraphQL <i>/</i></span><span class="serif">ffmpeg <i>/</i></span><span>Docker <i>/</i></span><span class="serif">Vercel <i>/</i></span>
+        <span>Clojure <i>/</i></span><span class="serif">PostgreSQL <i>/</i></span><span>Java <i>/</i></span><span class="serif">Go <i>/</i></span><span>Ruby <i>/</i></span><span class="serif">TypeScript <i>/</i></span><span>Python <i>/</i></span><span class="serif">Claude API <i>/</i></span><span>MCP <i>/</i></span><span class="serif">Quartz <i>/</i></span><span>GraphQL <i>/</i></span><span class="serif">ffmpeg <i>/</i></span><span>Docker <i>/</i></span><span class="serif">Vercel <i>/</i></span>
       </div>
     </div>
 
     <section class="wrap split" id="path" aria-labelledby="path-title">
       <div class="split-intro">
         <p class="label">01 / the path</p>
-        <h2 id="path-title">I started at the top of the stack and kept digging.</h2>
+        <h2 id="path-title" data-split="words">I started at the top of the stack and kept digging.</h2>
         <p class="body">My first years were interfaces. Then APIs. Now most of my time goes to concurrency, scheduling, and the AI systems that sit on top of all of it.</p>
       </div>
-      <ol class="layers">
+      <ol class="layers" data-stagger>
         <li style="--step: 0"><span class="when">2021</span><span class="title">Interfaces</span><span class="stack">React  Next.js  Cypress</span></li>
         <li style="--step: 1"><span class="when">2024</span><span class="title">APIs and services</span><span class="stack">Java  Go  GraphQL  OpenAPI</span></li>
         <li style="--step: 2" class="deep"><span class="when">2025</span><span class="title">Concurrency and infra</span><span class="stack">Clojure  Ruby  PostgreSQL  Quartz</span></li>
@@ -104,9 +117,9 @@
 
     <section class="wrap section" id="work" aria-labelledby="work-title">
       <p class="label">02 / selected work</p>
-      <h2 id="work-title">Things I've built lately</h2>
+      <h2 id="work-title" data-split="words">Things I've built lately</h2>
 
-      <article class="featured">
+      <article class="featured" data-reveal>
         <div>
           <p class="label">featured</p>
           <h3>Cluster-safe job processing</h3>
@@ -115,62 +128,65 @@
         </div>
         <div class="diagram" role="img" aria-label="Diagram: three servers claim work from one shared table">
           <div class="servers"><span>server a</span><span>server b</span><span>server c</span></div>
-          <svg aria-hidden="true" width="220" height="44" viewBox="0 0 220 44" fill="none" stroke="#6F7380" stroke-width="1.5"><path d="M40 2v20h140V2M110 22v20" stroke-dasharray="4 4"/></svg>
+          <svg class="wires" aria-hidden="true" width="220" height="44" viewBox="0 0 220 44" fill="none" stroke="#6F7380" stroke-width="1.5"><path d="M40 2v20h140V2M110 22v20" stroke-dasharray="4 4"/></svg>
           <div class="table">
             <p class="accent">work_items</p>
-            <div><span>node-01  gen 1</span><span data-state="done">done</span></div>
-            <div><span>node-02  gen 2</span><span data-state="running">running</span></div>
-            <div><span>node-03  gen 1</span><span data-state="claimed">claimed</span></div>
-            <div><span>node-04  gen 0</span><span data-state="pending">pending</span></div>
+            <div data-row><span>node-01  gen <span data-gen>1</span></span><span data-state="done">done</span></div>
+            <div data-row><span>node-02  gen <span data-gen>2</span></span><span data-state="running">running</span></div>
+            <div data-row><span>node-03  gen <span data-gen>1</span></span><span data-state="claimed">claimed</span></div>
+            <div data-row><span>node-04  gen <span data-gen>0</span></span><span data-state="pending">pending</span></div>
           </div>
         </div>
       </article>
 
       <div class="cards-head"><span>More work</span><span class="swipe mono dim">swipe <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-      <div class="cards">
+      <div class="cards" data-stagger>
         <article class="card">
-          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle pathLength="1" cx="12" cy="12" r="9"/><path pathLength="1" d="M12 7v5l3 2"/></svg>
           <h3>One scheduler for five services</h3>
           <p>Moved scheduled jobs off in-memory timers on every instance and onto a shared, database-backed scheduler. Schedules now survive restarts, and only one instance fires each run.</p>
           <p class="tags">Clojure / Quartz</p>
         </article>
         <article class="card">
-          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4h12v17M3 21h18M14 12h.01"/></svg>
+          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M6 21V4h12v17M3 21h18M14 12h.01"/></svg>
           <h3>Agents with one guarded door</h3>
           <p>A multi-agent setup where agents read through scoped tools and can only write to Jira through a single path, with rate limits, dry runs and an audit log of every write.</p>
           <p class="tags">TypeScript / Claude API / MCP</p>
         </article>
         <article class="card">
-          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></svg>
+          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M4 5h16v11H9l-5 4z"/><path pathLength="1" d="M8 10h8"/></svg>
           <h3>Ask your data in plain English</h3>
           <p>Pipelines that compare every item against a peer group and record the evidence behind each finding, plus an MCP server so anyone can ask it questions from Claude.</p>
           <p class="tags">TypeScript / PostgreSQL / MCP</p>
         </article>
         <article class="card">
-          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M18 5l2 2"/></svg>
+          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle pathLength="1" cx="8" cy="15" r="4"/><path pathLength="1" d="M11 12l9-9M16 7l3 3M18 5l2 2"/></svg>
           <h3>SSH and NETCONF host-key checks</h3>
           <p>Host-key verification shipped across four repositories, with a backward-compatible default and integration tests against simulated network devices.</p>
           <p class="tags">Ruby / containerlab</p>
         </article>
         <article class="card">
-          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10"/></svg>
+          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path pathLength="1" d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10"/></svg>
           <h3>Video automation</h3>
           <p>Clipping live streams while they run, template-driven graphics, and an editing pipeline that cuts on word boundaries using forced alignment.</p>
           <p class="tags">Python / ffmpeg / Whisper</p>
         </article>
         <article class="card card-stat">
-          <p class="big">317</p>
+          <p class="big" data-count>317</p>
           <p>merged pull requests in 15 weeks, on a platform I built and run on my own.</p>
         </article>
       </div>
     </section>
 
     <section class="wrap how" aria-labelledby="how-title">
-      <img src="assets/img/desk.jpg" width="1170" height="655" alt="Owen at his desk during the day, plants and a city print behind him" loading="lazy">
+      <div class="how-media" data-reveal>
+        <img src="assets/img/desk.jpg" width="1170" height="655" alt="Owen at his desk during the day, plants and a city print behind him" loading="lazy">
+      </div>
       <div>
         <p class="label">03 / how I work</p>
-        <h2 id="how-title">Boring on purpose.</h2>
-        <ol class="principles">
+        <h2 id="how-title">Boring <span class="serif">on purpose.</span></h2>
+        <p class="aside" aria-hidden="true">// the one heading on this page that doesn't animate. on purpose.</p>
+        <ol class="principles" data-stagger>
           <li><span class="num" aria-hidden="true">01</span><div><h3>Design it first</h3><p>I write down what I'm building and why before I write the code.</p></div></li>
           <li><span class="num" aria-hidden="true">02</span><div><h3>Test everything</h3><p>If it isn't tested, I don't trust it. That goes double for code an AI helped write.</p></div></li>
           <li><span class="num" aria-hidden="true">03</span><div><h3>Leave it simpler</h3><p>The best change makes the system smaller and easier to reason about.</p></div></li>
@@ -180,10 +196,10 @@
 
     <section class="wrap section" id="experience" aria-labelledby="exp-title">
       <p class="label">04 / experience</p>
-      <h2 id="exp-title">Where I've been</h2>
-      <div class="jobs">
+      <h2 id="exp-title" data-split="words">Where I've been</h2>
+      <div class="jobs" data-stagger>
         <div class="job">
-          <button type="button" aria-expanded="true" aria-controls="job-1" data-acc>
+          <button type="button" aria-expanded="true" aria-controls="job-1" data-acc data-cursor="toggle">
             <span class="job-when"><span class="dot now" aria-hidden="true"></span>2024 to now</span>
             <span class="job-role"><span class="role">Software Engineer</span><span class="where">Puppet (Perforce Software)</span></span>
             <span class="job-stack">Clojure  Java  Go  Ruby</span>
@@ -199,7 +215,7 @@
           </div>
         </div>
         <div class="job">
-          <button type="button" aria-expanded="false" aria-controls="job-2" data-acc>
+          <button type="button" aria-expanded="false" aria-controls="job-2" data-acc data-cursor="toggle">
             <span class="job-when"><span class="dot now" aria-hidden="true"></span>2025 to now</span>
             <span class="job-role"><span class="role">AI Systems Engineer (contract)</span><span class="where">The Rollup</span></span>
             <span class="job-stack">TypeScript  Claude  MCP  Postgres</span>
@@ -215,7 +231,7 @@
           </div>
         </div>
         <div class="job">
-          <button type="button" aria-expanded="false" aria-controls="job-3" data-acc>
+          <button type="button" aria-expanded="false" aria-controls="job-3" data-acc data-cursor="toggle">
             <span class="job-when"><span class="dot" aria-hidden="true"></span>2021 to 2024</span>
             <span class="job-role"><span class="role">Associate Software Engineer</span><span class="where">Puppet</span></span>
             <span class="job-stack">TypeScript  Ruby  Next.js</span>
@@ -231,7 +247,7 @@
           </div>
         </div>
         <div class="job">
-          <button type="button" aria-expanded="false" aria-controls="job-4" data-acc>
+          <button type="button" aria-expanded="false" aria-controls="job-4" data-acc data-cursor="toggle">
             <span class="job-when"><span class="dot" aria-hidden="true"></span>2017 to 2021</span>
             <span class="job-role"><span class="role">B.S. Computer Science, then App Academy</span><span class="where">Georgia State University</span></span>
             <span class="job-stack">Education</span>
@@ -248,21 +264,23 @@
     </section>
 
     <section class="wrap about" id="about" aria-labelledby="about-title">
-      <div class="about-photo">
+      <div class="about-photo" data-reveal>
         <img src="assets/img/portrait.jpg" width="1074" height="1200" alt="Portrait of Owen smiling, next to a large plant" loading="lazy">
-        <span class="sticker">hi, I'm Owen</span>
+        <span class="sticker" data-drag data-cursor="drag">hi, I'm Owen</span>
+        <span class="sticker sticker-plants" data-drag data-cursor="drag" aria-hidden="true">plants: a lot</span>
+        <span class="sticker sticker-atl" data-drag data-cursor="drag" aria-hidden="true">ATL</span>
       </div>
       <div>
         <p class="label" id="about-title">05 / about</p>
-        <p class="pull">I picked up Java, Ruby and Clojure mostly because something needed fixing and I was the one handed it.</p>
+        <p class="pull" data-scrub>I picked up Java, Ruby and Clojure mostly because something needed fixing and I was the one handed it.</p>
         <p class="body">I'm a software engineer in Atlanta. Most of my work now is backend: job scheduling, concurrency, and making sure work doesn't run twice or get lost when a server goes down. For the past year I've also been building AI systems from scratch.</p>
         <p class="body">I use AI coding tools every day, but everything still gets a design doc, tests and a review before it ships. Off the clock I'm usually looking after a lot of plants.</p>
       </div>
     </section>
 
     <section class="wrap contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Got a system that <br>has to hold up? <br><span class="accent">Let's talk.</span></h2>
-      <div class="actions">
+      <h2 id="contact-title" data-split="chars">Got a system that <br>has to hold up? <br><span class="accent serif talk">Let's talk.<svg class="squiggle" aria-hidden="true" viewBox="0 0 440 20" preserveAspectRatio="none"><path d="M6 13 C 70 3, 130 3, 200 10 S 340 18, 434 6" pathLength="1"/></svg></span></h2>
+      <div class="actions" data-reveal>
         <a class="btn btn-primary" href="mailto:owen.beckles@outlook.com">owen.beckles@outlook.com</a>
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/becklesowen/">LinkedIn</a>
         <a class="btn btn-ghost" href="https://github.com/owenbeckles">GitHub</a>

@@ -8,8 +8,56 @@
   const states = ['pending', 'claimed', 'running', 'done'];
   let tick = 3; // the markup starts on this frame: one node of each state
 
-  function render() {
-    if (phraseEl) phraseEl.textContent = phrases[tick % phrases.length];
+  // Swap the phrase by scrambling each letter through a few glyphs first.
+  const glyphs = '<>/\\[]{}=+*#_01';
+  let scrambleRun = 0;
+
+  function scramble(el, text) {
+    const run = ++scrambleRun;
+    const from = el.textContent;
+    const letters = Array.from({ length: Math.max(from.length, text.length) }, (_, i) => {
+      const start = Math.floor(Math.random() * 10);
+      return { from: from[i] || '', to: text[i] || '', start, end: start + 6 + Math.floor(Math.random() * 12) };
+    });
+    let frame = 0;
+
+    (function draw() {
+      if (run !== scrambleRun) return;
+      const out = document.createDocumentFragment();
+      let plain = '';
+      let settled = 0;
+      letters.forEach((l) => {
+        if (frame >= l.end) {
+          plain += l.to;
+          settled += 1;
+        } else if (frame < l.start) {
+          plain += l.from;
+        } else if (l.to === ' ') {
+          plain += ' ';
+        } else {
+          if (plain) out.append(plain);
+          plain = '';
+          const glyph = document.createElement('span');
+          glyph.className = 'glyph';
+          glyph.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+          out.append(glyph);
+        }
+      });
+      if (plain) out.append(plain);
+      el.replaceChildren(out);
+      if (settled < letters.length) {
+        frame += 1;
+        requestAnimationFrame(draw);
+      }
+    })();
+  }
+
+  function render(animate) {
+    if (phraseEl) {
+      const phrase = phrases[tick % phrases.length];
+      if (animate) scramble(phraseEl, phrase);
+      else phraseEl.textContent = phrase;
+    }
     rows.forEach((el, i) => {
       const state = states[Math.min(3, Math.max(0, (tick % 7) - i))];
       el.textContent = state;
@@ -19,11 +67,12 @@
 
   if (!reduceMotion) {
     tick = 0;
-    render();
+    render(false);
+    if (phraseEl) setTimeout(() => scramble(phraseEl, phrases[0]), 600);
     setInterval(() => {
       tick += 1;
-      render();
-    }, 2200);
+      render(true);
+    }, 2600);
   }
 
   // Experience: one row open at a time.
